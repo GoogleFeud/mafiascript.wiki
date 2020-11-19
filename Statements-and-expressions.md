@@ -1,5 +1,13 @@
 Mafiascript has **statements** and **expressions**. This page explains the differences between the two. 
 
+- [Statements](https://github.com/GoogleFeud/mafiascript/wiki/Statements-and-expressions#statements)
+   - [If](https://github.com/GoogleFeud/mafiascript/wiki/Statements-and-expressions#statements)
+   - [Loop](https://github.com/GoogleFeud/mafiascript/wiki/Statements-and-expressions#statements)
+   - [Declaration](https://github.com/GoogleFeud/mafiascript/wiki/Statements-and-expressions#statements)
+   - [Assignment](https://github.com/GoogleFeud/mafiascript/wiki/Statements-and-expressions#assignment)
+   - [Return](https://github.com/GoogleFeud/mafiascript/wiki/Statements-and-expressions#assignment)
+- [Expressions](https://github.com/GoogleFeud/mafiascript/wiki/Statements-and-expressions#assignment)
+
 # Statements
 
 Statements are a piece of code that **do not return anything** and control the **flow** of the program. 
