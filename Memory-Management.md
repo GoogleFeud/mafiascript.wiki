@@ -22,7 +22,7 @@ When `add` gets called, a new enviourment gets created, only for this call of th
 
 ## Captures
 
-Captures is a list of values to "capture" inisde the function, so they become accessable to it. Since there is no real garbage collection, the interpreter must be sure that all the variables used in a **non-global function** are accessible and not destroyed. Captured variables live until the function they got captured in gets destroyed. 
+Captures is a list of values to "capture" inisde the function, so they become accessible to it. Since there is no real garbage collection, the interpreter must be sure that all the variables used in a **non-global function** are accessible and not destroyed. Captured variables live until the function they got captured in gets destroyed. 
 
 Global functions can't have captures, and global variables shouldn't be captured because they are **always accessible**. 
 
