@@ -66,6 +66,14 @@ let recursiveFn;
 recursiveFn = [recursiveFn](...) => {...};
 ```
 
+Alternatively, if you do not want to use captures, you can pass the function as an argument:
+
+```
+const recursiveFn = (_, n) => {
+     _(_, n-1);
+};
+```
+
 #### Capture performance
 
 Technically speaking, not only is it safe to use captures, it's also pretty fast. A function has only two enviourments: the global enviourment, and a local one. That makes variable lookup faster, because the interpreter would have to go only through 2 envioruments to get the variable. Imagine you were creating a function inside 5 nested enviourments. The interpreter would be going through 5 enviourments to find a variable that's used inside the function.
