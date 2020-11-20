@@ -48,7 +48,7 @@ You can almost **always** use arguments instead of captures. The only good use o
 Let's assume there is a global variable called `array`, consisting of integers, and we don't know the length of it. We have to write a function called `res`, which adds all values of the array with the number `x` if the elements are more than 10, or it subtracts the number `x` from every element if the elements are less than 10.
 ```
 const res = (x) => {
-  if (array.size() >= 10) return array.map([x](element) => element + x);
+  if (array.size() >= 10) return array.map([x](element) => element + x)
   else return array.map([x](element) => element - x);
 };
 ```
