@@ -53,4 +53,10 @@ const res = (x) => {
 };
 ```
 
-Here we **have to** capture `x` if we want to use the `map` function. The function we provide to `map` only has access to it's own isolated enviourment (which only has an `element` variable) and to the global enviourment. The function we provide to `map` will be deleted before `x` gets deleted, so there isn't any memory overhead. If we had to this without captures, we'd have to use a `loop`. 
+This is an interesting case. If functions didn't have captures and they could access variables in the outside non-global enviourment, the code would be 100% valid without the capture because the function provided inside the map function gets destroyed before the variable `x` does.
+
+Here we **have to** capture `x` if we want to use the `map` function. The function we provide to `map` only has access to it's own isolated enviourment (which only has an `element` variable) and to the global enviourment. There isn't any memory overhead, because like I mentioned above, the function gets destoryed before the `x` variable does. 
+
+#### Capture performance
+
+Technically speaking, not only is it safe to use captures, it's also pretty fast. A function has only two enviourments: the global enviourment, and a local one. That makes variable lookup faster, because the interpreter would have to go only through 2 envioruments to get the variable. Imagine you were creating a function inside 5 nested enviourments. The interpreter would be going through 5 enviourments to find a variable that's used inside the function.
