@@ -73,3 +73,21 @@ const binarySearch = (arr, value, start = 0, end = arr.size()) => {
    else return binarySearch(arr, value, mid + 1, end);
 };
 ```
+
+## Classes
+
+```
+const Person = (name, age) => {
+   const _ = {
+      "name": name,
+      "age": age
+   };
+
+   _.isUnderage = |_|(minAge = 18) => {
+      if (_.age > minAge) return false;
+      return true;
+   };
+
+   return _;
+};
+```
