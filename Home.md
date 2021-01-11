@@ -34,7 +34,7 @@ const objectCreator = (a, b) => {
     "b": b
   };
 
-   obj.doSomething = [obj]() => obj.a + obj.b; 
+   obj.doSomething = |obj| => obj.a + obj.b; 
    return obj;
 }; 
 
